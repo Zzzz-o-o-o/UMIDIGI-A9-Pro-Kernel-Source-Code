@@ -28,10 +28,29 @@ Under `extracted/UMIDIGI_A9_Pro_64GB_V1.0_20201121/`:
 - `vendor_modules/` — Stock `/vendor/lib/modules/*.ko` kernel modules (`wlan_drv_gen3.ko`, `wmt_drv.ko`, `wmt_chrdev_wifi.ko`, `bt_drv.ko`, `gps_drv.ko`, `fmradio_drv.ko`, `fpsgo.ko`, `met.ko`)
 - `metadata/` — Sanitized `device_specs.txt`, `partitions_gpt.txt`, and `sha256sums.txt`
 
+## Large Stock Firmware Images (Hugging Face)
+
+Firmware images exceeding GitHub's 100 MB file limit (such as `super.img` and `md1img.img`) together with the sanitized stock partition dumps (24 images total, excluding Magisk-patched `boot.img`) are hosted on Hugging Face:
+
+- **Hugging Face Dataset**: https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code
+- **All Stock Images (`images/`)**: https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code/tree/main/UMIDIGI_A9_Pro_64GB_V1.0_20201121/images
+- **Checksums (`SHA256SUMS.txt`)**: https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code/blob/main/SHA256SUMS.txt
+
+Key large files (>100 MB):
+
+| File | Size | Direct Link |
+| --- | ---: | --- |
+| `super.img` | 3,584.00 MiB | [Download from Hugging Face](https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code/resolve/main/UMIDIGI_A9_Pro_64GB_V1.0_20201121/images/super.img) |
+| `md1img.img` | 100.00 MiB | [Download from Hugging Face](https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code/resolve/main/UMIDIGI_A9_Pro_64GB_V1.0_20201121/images/md1img.img) |
+
 ## Excluded Files
 
-The following are intentionally excluded via `.gitignore`:
+The following are intentionally excluded from both GitHub and Hugging Face:
 
-- Full raw firmware dumps (`stock_rom/`, including `super.img` 3.5 GiB)
-- Device-unique / personal data (serial numbers, IMEIs, SIM/carrier properties, runtime `/sys/firmware/fdt`, `userdata`, `nvram`/`nvdata`, etc.)
-- Local host tools (`tools/`)
+- Magisk-patched `boot.img` (unpacked stock kernel binary and boot headers are included under `extracted/`)
+- Device-unique / personal data (serial numbers, IMEIs, SIM/carrier properties, runtime `/sys/firmware/fdt`, `userdata`, `nvram`/`nvdata`, `protect1`/`protect2`, `persist`, `proinfo`, `seccfg`, etc.)
+- Local host tools (`tools/`) and raw local dump directory (`stock_rom/` via `.gitignore`)
+
+## License
+
+This repository is licensed under the **GNU General Public License v2.0 (GPL-2.0)** — see [LICENSE](LICENSE) (following [UMIDIGI-Official/UMIDIGI-F2-Kernel-Source-Code](https://github.com/UMIDIGI-Official/UMIDIGI-F2-Kernel-Source-Code)).
