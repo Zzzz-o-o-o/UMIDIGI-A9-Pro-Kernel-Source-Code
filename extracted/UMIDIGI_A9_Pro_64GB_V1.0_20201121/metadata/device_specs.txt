@@ -1,0 +1,31 @@
+# UMIDIGI A9 Pro (64GB) - Sanitized Device & Kernel Specifications
+
+Model: UMIDIGI A9 Pro (64GB)
+SoC / Platform: MediaTek MT6771 (Helio P60, aarch64)
+Android Version: 10 (QP1A.190711.020)
+Build Display ID: UMIDIGI_A9_Pro_64GB_V1.0_20201121
+Build Fingerprint: UMIDIGI/A9_Pro/A9_Pro:10/QP1A.190711.020/2011211110:user/release-keys
+Build Description: full_g2029upt_v1_gd_ym_a9pro1_q-user 10 QP1A.190711.020 2011211110 release-keys
+Dynamic Partitions: true (super partition: 3.5 GiB)
+A/B Slots: false (non-A/B)
+
+## Kernel Version (boot)
+Linux version 4.14.141 (nobody@android-build) (Android (5484270 based on r353983c) clang version 9.0.3 (https://android.googlesource.com/toolchain/clang 745b335211bb9eadfa6aa6301f84715cee4b37c5) (https://android.googlesource.com/toolchain/llvm 60cf23e54e46c807513f7a36d0a7b777920b5881) (based on LLVM 9.0.3svn)) #1 SMP PREEMPT Thu Jan 28 15:03:59 CST 2021
+
+## Kernel Version (recovery)
+Linux version 4.14.141 (nobody@android-build) (Android (5484270 based on r353983c) clang version 9.0.3 (https://android.googlesource.com/toolchain/clang 745b335211bb9eadfa6aa6301f84715cee4b37c5) (https://android.googlesource.com/toolchain/llvm 60cf23e54e46c807513f7a36d0a7b777920b5881) (based on LLVM 9.0.3svn)) #1 SMP PREEMPT Mon Dec 28 16:10:26 CST 2020
+
+## Kernel Command Line (sanitized)
+console=tty0 console=ttyS0,921600n1 vmalloc=400M slub_debug=OFZPU swiotlb=noforce page_owner=on cgroup.memory=nosocket,nokmem androidboot.hardware=mt6771 firmware_class.path=/vendor/firmware loop.max_part=7 has_battery_removed=0 androidboot.boot_devices=bootdevice,11230000.mmc root=/dev/ram androidboot.verifiedbootstate=orange bootopt=64S3,32N2,64N2 buildvariant=user androidboot.atm=disabled androidboot.meta_log_disable=0 printk.disable_uart=1 androidboot.serialno=<REDACTED> androidboot.bootreason=reboot gpt=1 usb2jtag_mode=0 mrdump_ddrsv=yes mrdump_cb=0x11e000,0x2000 androidboot.dtb_idx=0 androidboot.dtbo_idx=0
+
+## Device Tree & Hardware Identifiers (from /proc/config.gz)
+CONFIG_MACH_MT6771=y
+CONFIG_BUILD_ARM64_APPENDED_DTB_IMAGE_NAMES="mediatek/mt6771"
+CONFIG_BUILD_ARM64_DTB_OVERLAY_IMAGE_NAMES="mediatek/g2029upt_v1_gd_ym_a9pro1_q"
+CONFIG_CUSTOM_KERNEL_LCM="nt35695_fhd_dsi_vdo_truly_rt5081 nt35695B_fhd_dsi_vdo_auo_rt5081"
+CONFIG_LCM_WIDTH="1080"
+CONFIG_LCM_HEIGHT="2340"
+CONFIG_CUSTOM_KERNEL_IMGSENSOR="imx586_mipi_raw imx576_mipi_raw ov16880_mipi_raw ov5670_mipi_raw"
+CONFIG_MTK_COMBO_CHIP="CONSYS_6771"
+CONFIG_MODULES=y
+CONFIG_MODVERSIONS=y
