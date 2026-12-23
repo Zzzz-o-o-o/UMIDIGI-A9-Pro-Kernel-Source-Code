@@ -60,7 +60,7 @@ Custom kernel bring-up repository for the **UMIDIGI A9 Pro (64GB, MediaTek MT677
 
 ## Large Stock Firmware Images (Hugging Face)
 
-Firmware images exceeding GitHub's 100 MB file limit (such as `super.img` and `md1img.img`) together with the sanitized stock partition dumps (24 images total, excluding Magisk-patched `boot.img`) are hosted on Hugging Face:
+Firmware images exceeding GitHub's 100 MB file limit (such as `super.img` and `md1img.img`) together with the sanitized stock partition dumps (24 images total, excluding `boot.img`) are hosted on Hugging Face:
 
 - **Hugging Face Dataset**: https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code
 - **All Stock Images (`images/`)**: https://huggingface.co/datasets/Zzzzooo/UMIDIGI-A9-Pro-Kernel-Source-Code/tree/main/UMIDIGI_A9_Pro_64GB_V1.0_20201121/images
@@ -77,7 +77,7 @@ Key large files (>100 MB):
 
 The following are intentionally excluded from both GitHub and Hugging Face:
 
-- Magisk-patched `boot.img` (unpacked stock kernel binary and boot headers are included under `extracted/`)
+- `boot.img` (unpacked stock kernel binary and boot headers are included under `extracted/`)
 - Device-unique / personal data (serial numbers, IMEIs, SIM/carrier properties, runtime `/sys/firmware/fdt`, `userdata`, `nvram`/`nvdata`, `protect1`/`protect2`, `persist`, `proinfo`, `seccfg`, etc.)
 - Local host tools (`tools/`) and raw local dump directory (`stock_rom/` via `.gitignore`)
 
