@@ -1,0 +1,1 @@
+obj-$(CONFIG_MTK_TEMP_FM78100) += fm78100.o

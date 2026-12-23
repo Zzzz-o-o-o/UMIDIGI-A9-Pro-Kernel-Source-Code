@@ -1,0 +1,12 @@
+config CUSTOM_KERNEL_TEMPURATURE
+	bool "CUSTOM KERNEL TEMPERATURE Sensor"
+	default n
+	help
+	  Enable support for infrared/contact temperature sensors.
+
+config MTK_TEMP_FM78100
+	bool "Fudan Micro FM78100 IR Temperature Sensor"
+	depends on CUSTOM_KERNEL_TEMPURATURE
+	default n
+	help
+	  Support for the Fudan Micro FM78100 I2C infrared thermometer.
