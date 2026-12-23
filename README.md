@@ -23,10 +23,15 @@ Under `extracted/UMIDIGI_A9_Pro_64GB_V1.0_20201121/`:
 
 - `kernel/defconfig` & `kernel/config.gz` — Exact running kernel configuration extracted from `/proc/config.gz`
 - `dtb/` — Device Tree Blobs (`dtb`, `kernel_dtb`, `recovery_dtbo`, `dtbo.img`) extracted from firmware partitions
+- `dts/` — Decompiled Device Tree Sources (`mt6771_base.dts`, `g2029upt_v1_gd_ym_a9pro1_q_dtbo.dts`, decompiled with `DTC 1.7.0`)
 - `boot_header/` — Boot and recovery image header parameters (`HEADER_VER=2`, `PAGESIZE=2048`, cmdline, OS patch level)
 - `prebuilt/` — Unpacked prebuilt stock Linux `4.14.141` kernel binaries (`boot_kernel`, `recovery_kernel`)
 - `vendor_modules/` — Stock `/vendor/lib/modules/*.ko` kernel modules (`wlan_drv_gen3.ko`, `wmt_drv.ko`, `wmt_chrdev_wifi.ko`, `bt_drv.ko`, `gps_drv.ko`, `fmradio_drv.ko`, `fpsgo.ko`, `met.ko`)
 - `metadata/` — Sanitized `device_specs.txt`, `partitions_gpt.txt`, and `sha256sums.txt`
+
+Documentation:
+
+- [docs/HARDWARE_BOM.md](docs/HARDWARE_BOM.md) — Verified hardware component & IC part number list (SoC, SK hynix uMCP, FocalTech FT8719 TDDI, 5 cameras, PMICs, SmartPA, sensors, wireless combo)
 
 ## Large Stock Firmware Images (Hugging Face)
 
